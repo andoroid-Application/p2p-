@@ -1,0 +1,6 @@
+{
+  "name": "P2P共有",
+  "description": "127.0.0.1:8765の自動ホスト/ゲスト判定と5秒ポーリング、常駐サービス・WakeLock・MediaStore自動保存で複数ユーザー間のテキストとファイルを共有するアプリ。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

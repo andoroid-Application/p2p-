@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">P2P共有</string>
+    <string name="service_channel_name">P2P通信サービス</string>
+    <string name="service_channel_description">ホスト／ゲスト通信と5秒ごとの自動確認を維持します</string>
+    <string name="alert_channel_name">新着アイテム通知</string>
+    <string name="alert_channel_description">ホスト上で新着テキストやファイルを自動検出したときに通知します</string>
+    <string name="notif_action_check_now">今すぐ確認</string>
+    <string name="notif_action_stop">停止</string>
+</resources>
